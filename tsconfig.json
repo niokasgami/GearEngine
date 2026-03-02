@@ -1,0 +1,14 @@
+{
+    "compilerOptions": {
+        "module": "ESNext",
+        "moduleResolution": "node",
+        "target": "es6",
+        "allowImportingTsExtensions": false,
+        "importHelpers": true
+    },
+    "include": [
+        "node_modules/@fenixengine/rmmz-ts/libs/**/*",
+        "src/**/*",
+        "node_modules/tslib/**/*"
+    ]
+}
